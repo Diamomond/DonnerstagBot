@@ -1,7 +1,6 @@
 const { createInterface } = require('node:readline');
 const { execSync } = require('child_process');
 const fetch = require('node-fetch');
-const moment = require ('moment');
 const { Client, Routes, GatewayIntentBits } = require('discord.js');
 
 
